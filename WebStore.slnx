@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="WebStore.Admin/WebStore.Admin.csproj" />
+    <Project Path="WebStore.API/WebStore.API.csproj" />
+    <Project Path="WebStore.Application/WebStore.Application.csproj" />
+    <Project Path="WebStore.Domain/WebStore.Domain.csproj" />
+    <Project Path="WebStore.Infrastructure/WebStore.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
