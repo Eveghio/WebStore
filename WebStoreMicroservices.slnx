@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/CatalogService/" />
+  <Folder Name="/NotificationService/">
+    <Project Path="NotificationService.API/NotificationService.API.csproj" />
+    <Project Path="NotificationService.Application/NotificationService.Application.csproj" />
+    <Project Path="NotificationService.Domain/NotificationService.Domain.csproj" />
+    <Project Path="NotificationService.Infrastructure/NotificationService.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="SharedKernel/WebStore.SharedKernel.csproj" />
+</Solution>
